@@ -3,7 +3,7 @@
 # ml-fraud-log-reg - MLCop
 A playground for detection of fradulent insurance claims, based on machine learning algorithms.
 
-MLCop is a Logarithmic Regression based machine learning solution for fraud detection in medical insurance claims processing. MLCop provides user with a web-based form to enter medical claim details and prints the evaluation of entered claim as fradulent / non-fradulent, by consuming web services which expose a pre-trained Logarithmic Regression model.
+MLCop is a Logistic Regression based machine learning solution for fraud detection in medical insurance claims processing. MLCop provides user with a web-based form to enter medical claim details and prints the evaluation of entered claim as fradulent / non-fradulent, by consuming web services which expose a pre-trained Logistic Regression model.
 
 ***
 
@@ -28,4 +28,5 @@ MLCop is a Logarithmic Regression based machine learning solution for fraud dete
 1. _Application Server: Flask; flask V 0.12.2_
 1. _Model Persistence Library: Scikit JobLib; sklearn.externals.joblib V 0.19.1_
 1. _Utility libraries: jsonify_
+1. _IDE:Anaconda_
 
